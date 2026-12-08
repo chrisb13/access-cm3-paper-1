@@ -1,4 +1,4 @@
-{% raw %}
+<!-- {% raw %} -->
 # recipe_broader_surface_energy_shared_comparison
 
 ESMValTool recipe that produced the figures for experiment **cm3-run-27-07-2026-PD-control**. [Back to the figures](../recipe_broader_surface_energy_shared_comparison.md).
@@ -312,4 +312,4 @@ datasets:
   reference_for_monitor_diags: true
 ```
 
-{% endraw %}
+<!-- {% endraw %} -->

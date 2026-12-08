@@ -1,4 +1,4 @@
-{% raw %}
+<!-- {% raw %} -->
 # recipe_enso_ref_characteristics
 
 ESMValTool recipe that produced the figures for experiment **cm3-run-27-07-2026-PD-control**. [Back to the figures](../recipe_enso_ref_characteristics.md).
@@ -553,4 +553,4 @@ datasets:
   tier: 2
 ```
 
-{% endraw %}
+<!-- {% endraw %} -->
