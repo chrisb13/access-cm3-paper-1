@@ -70,7 +70,161 @@ markdown_extensions:
 # once a CM3 experiment has been run and pushed -- nothing has been
 # pushed through this site yet, so there's only Home for now.
 nav:
-  - Home: pages/index.md
+- Home: pages/index.md
+- autocorrelation_and_amplitude:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/autocorrelation_and_amplitude.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/autocorrelation_and_amplitude.ipynb
+- Bottom_age_tracer_in_ACCESS_OM3:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Bottom_age_tracer_in_ACCESS_OM3.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Bottom_age_tracer_in_ACCESS_OM3.ipynb
+- Currents_streamfunction_variability:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Currents_streamfunction_variability.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Currents_streamfunction_variability.ipynb
+- Equatorial_pacific:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Equatorial_pacific.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Equatorial_pacific.ipynb
+- flux-conservation:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/flux-conservation.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/flux-conservation.ipynb
+- global-time-series:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/global-time-series.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/global-time-series.ipynb
+- MeridionalHeatTransport:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/MeridionalHeatTransport.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/MeridionalHeatTransport.ipynb
+- MLD:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/MLD.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/MLD.ipynb
+- MLD_manual:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/MLD_manual.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/MLD_manual.ipynb
+- MLD_max:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/MLD_max.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/MLD_max.ipynb
+- Overturning_in_ACCESS_OM3:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Overturning_in_ACCESS_OM3.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Overturning_in_ACCESS_OM3.ipynb
+- pPV:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/pPV.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/pPV.ipynb
+- salinity:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/salinity.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/salinity.ipynb
+- SeaIce_area:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SeaIce_area.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SeaIce_area.ipynb
+- SeaIce_mass_budget_climatology:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SeaIce_mass_budget_climatology.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SeaIce_mass_budget_climatology.ipynb
+- SeaIce_speed:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SeaIce_speed.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SeaIce_speed.ipynb
+- SeaIce_Vol:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SeaIce_Vol.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SeaIce_Vol.ipynb
+- SSH:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SSH.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SSH.ipynb
+- SSS:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SSS.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SSS.ipynb
+- SST:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SST.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SST.ipynb
+- SST_trend_global:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/SST_trend_global.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/SST_trend_global.ipynb
+- StraitTransports:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/StraitTransports.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/StraitTransports.ipynb
+- temp-salt-vs-depth-latitude:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/temp-salt-vs-depth-latitude.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/temp-salt-vs-depth-latitude.ipynb
+- temp-salt-vs-depth-time:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/temp-salt-vs-depth-time.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/temp-salt-vs-depth-time.ipynb
+- timeseries:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/timeseries.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/timeseries.ipynb
+- Timeseries_daily_extreme_from_2D_fields:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Timeseries_daily_extreme_from_2D_fields.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Timeseries_daily_extreme_from_2D_fields.ipynb
+- TOA_CRE:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/TOA_CRE.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/TOA_CRE.ipynb
+- Transects:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Transects.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Transects.ipynb
+- Transects-mixing:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/Transects-mixing.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/Transects-mixing.ipynb
+- water-conservation:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/water-conservation.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/water-conservation.ipynb
+- WM_evaluation:
+  - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/WM_evaluation.md
+  - Notebook: pages/experiments/cm3-run-27-07-2026-PD-control/notebooks/WM_evaluation.ipynb
+- ESMValTool recipes:
+  - ENSO:
+    - recipe_enso_characteristics:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_characteristics.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_characteristics.md
+    - recipe_enso_climatology1:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_climatology1.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_climatology1.md
+    - recipe_enso_climatology_level2_3:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_climatology_level2_3.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_climatology_level2_3.md
+    - recipe_enso_divedown11_13:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_divedown11_13.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_divedown11_13.md
+    - recipe_enso_divedown910_1415:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_divedown910_1415.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_divedown910_1415.md
+    - recipe_enso_feedback:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_feedback.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_feedback.md
+    - recipe_enso_feedbacknhf:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_feedbacknhf.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_feedbacknhf.md
+    - recipe_enso_ref_basicclimatology:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_ref_basicclimatology.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_ref_basicclimatology.md
+    - recipe_enso_ref_characteristics:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_ref_characteristics.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_ref_characteristics.md
+    - recipe_enso_teleconnection:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_enso_teleconnection.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_enso_teleconnection.md
+  - Broader evaluation:
+    - recipe_broader_catchment_runoff_et_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_catchment_runoff_et_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_catchment_runoff_et_shared_comparison.md
+    - recipe_broader_extremes_PD:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_extremes_PD.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_extremes_PD.md
+    - recipe_broader_land_water_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_land_water_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_land_water_shared_comparison.md
+    - recipe_broader_mjo_precipitation_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_mjo_precipitation_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_mjo_precipitation_shared_comparison.md
+    - recipe_broader_radiation_budget_PD:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_radiation_budget_PD.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_radiation_budget_PD.md
+    - recipe_broader_surface_climate_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_surface_climate_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_surface_climate_shared_comparison.md
+    - recipe_broader_surface_energy_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_surface_energy_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_surface_energy_shared_comparison.md
+    - recipe_broader_toa_radiation_cre_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_broader_toa_radiation_cre_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_broader_toa_radiation_cre_shared_comparison.md
+  - Monthly:
+    - recipe_monthly_precipitation_shared_comparison:
+      - Summary: pages/experiments/cm3-run-27-07-2026-PD-control/recipe_monthly_precipitation_shared_comparison.md
+      - Recipe: pages/experiments/cm3-run-27-07-2026-PD-control/recipes/recipe_monthly_precipitation_shared_comparison.md
 
 extra:
   generator: false
