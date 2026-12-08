@@ -1,4 +1,4 @@
-{% raw %}
+<!-- {% raw %} -->
 # recipe_broader_radiation_budget_PI
 
 ESMValTool recipe that produced the figures for experiment **cm3-run-27-07-2026-PI-control**. [Back to the figures](../recipe_broader_radiation_budget_PI.md).
@@ -353,4 +353,4 @@ diagnostics:
 datasets: []
 ```
 
-{% endraw %}
+<!-- {% endraw %} -->

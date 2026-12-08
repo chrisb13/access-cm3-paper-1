@@ -1,4 +1,4 @@
-{% raw %}
+<!-- {% raw %} -->
 # recipe_broader_toa_radiation_cre_shared_comparison
 
 ESMValTool recipe that produced the figures for experiment **cm3-run-27-07-2026-PI-control**. [Back to the figures](../recipe_broader_toa_radiation_cre_shared_comparison.md).
@@ -243,4 +243,4 @@ datasets:
   reference_for_monitor_diags: true
 ```
 
-{% endraw %}
+<!-- {% endraw %} -->

@@ -1,4 +1,4 @@
-{% raw %}
+<!-- {% raw %} -->
 # recipe_PI_climatology1
 
 ESMValTool recipe that produced the figures for experiment **cm3-run-27-07-2026-PI-control**. [Back to the figures](../recipe_PI_climatology1.md).
@@ -287,4 +287,4 @@ diagnostics:
 datasets: []
 ```
 
-{% endraw %}
+<!-- {% endraw %} -->
